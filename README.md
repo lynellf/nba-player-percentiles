@@ -111,7 +111,3 @@ On completion, `OUTPUT_FILE` contains a JSON object with this nested structure:
      }
    }
    ```
-
-## License
-
-MIT License
